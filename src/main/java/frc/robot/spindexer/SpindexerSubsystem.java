@@ -40,8 +40,18 @@ public class SpindexerSubsystem extends SubsystemBase {
         return motor.get();
     }
 
+    /**
+     * Gets the current angular velocity
+     *
+     * @return {rps} angular velocity
+     */
+    private double getAngularVelocity() {
+        return motor.getVelocity().getValueAsDouble();
+    }
+
     @Override
     public void initSendable(SendableBuilder builder) {
         builder.addDoubleProperty("motor speed {frac}", this::getMotorSpeed, this::moveMotorSpeed);
+        builder.addDoubleProperty("angular velocity {rps}", this::getAngularVelocity, null);
     }
 }
