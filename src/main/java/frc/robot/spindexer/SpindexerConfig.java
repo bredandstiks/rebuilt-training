@@ -8,7 +8,9 @@ public class SpindexerConfig {
     public static final TalonFXConfiguration motorConfig =
             new TalonFXConfiguration(); // does not take args
     private static final double CURRENT_LIMIT = 80.0;
-    public static final double START_SPEED = 0.5;
+
+    /** start() motor speed */
+    public static final double MOTOR_SPEED = 0.5;
 
     static {
         // Positive velocity pushes fuel into feeder

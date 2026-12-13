@@ -23,7 +23,7 @@ public class SpindexerSubsystem extends SubsystemBase {
 
     /** Starts the spindexer at 0.5 speed. */
     public void start() {
-        moveMotorSpeed(SpindexerConfig.START_SPEED);
+        moveMotorSpeed(SpindexerConfig.MOTOR_SPEED);
     }
 
     /** Stops the spindexer. */
