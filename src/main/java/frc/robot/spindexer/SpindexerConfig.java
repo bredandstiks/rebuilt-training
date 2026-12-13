@@ -10,7 +10,7 @@ public class SpindexerConfig {
     private static final double CURRENT_LIMIT = 80.0;
 
     /** start() motor speed */
-    public static final double MOTOR_SPEED = 0.5;
+    public static final double MOTOR_SPEED = 0.5; // TODO: test speed
 
     static {
         // Positive velocity pushes fuel into feeder
