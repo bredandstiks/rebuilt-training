@@ -7,7 +7,8 @@ Trainees, please go to [`TRAINING.md`](TRAINING.md)
 ## Controls
 
 ### Xbox Controller Bindings
-(Add documented controls here)
+| Control (Button/Axis) | Binding |
+| Left Bumper | Start/Stop Spindexer |
 
 ### SmartDashboard Mappings
 What each control is in SmartDashboard, in Keyboard Settings.
