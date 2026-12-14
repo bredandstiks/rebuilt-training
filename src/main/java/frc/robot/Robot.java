@@ -9,19 +9,29 @@ import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
 import edu.wpi.first.wpilibj2.command.CommandScheduler;
 import edu.wpi.first.wpilibj2.command.Commands;
 import edu.wpi.first.wpilibj2.command.button.CommandXboxController;
-import edu.wpi.first.wpilibj2.command.button.Trigger;
 
+import frc.robot.intake.IntakeSubsystem;
 import frc.robot.spindexer.SpindexerSubsystem;
 
 public class Robot extends TimedRobot {
     private final SpindexerSubsystem spindexer = new SpindexerSubsystem();
+    private final IntakeSubsystem intake = new IntakeSubsystem();
     private final CommandXboxController controller = new CommandXboxController(0);
-    private Trigger leftBumper = controller.leftBumper(null);
 
     public Robot() {
-        SmartDashboard.putData("Spindexer", spindexer);
+        initDashboard();
+        initBindings();
+    }
 
+    private void initDashboard() {
+        SmartDashboard.putData("Spindexer", spindexer);
+        SmartDashboard.putData("Intake", intake);
+    }
+
+    private void initBindings() {
         controller.leftBumper().whileTrue(Commands.startEnd(spindexer::start, spindexer::stop));
+        controller.povDown().onTrue(intake.runOnce(intake::deploy));
+        controller.povUp().onTrue(intake.runOnce(intake::stow));
     }
 
     @Override

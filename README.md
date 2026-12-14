@@ -7,8 +7,11 @@ Trainees, please go to [`TRAINING.md`](TRAINING.md)
 ## Controls
 
 ### Xbox Controller Bindings
+Controls:
 | Control (Button/Axis) | Binding |
 | Left Bumper | Start/Stop Spindexer |
+| Down Arrow | Deploy Intake |
+| Up Arrow | Stow Intake |
 
 ### SmartDashboard Mappings
 What each control is in SmartDashboard, in Keyboard Settings.
